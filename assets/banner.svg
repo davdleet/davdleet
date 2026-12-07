@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
+  <title id="t">Sung Won (David) Lee, software developer in Seoul</title>
+  <desc id="d">How an idea becomes a thing: idea, prototype, test, ship, live.</desc>
+  <style>
+    .f { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .name { font-size: 54px; font-weight: 700; fill: #ffffff; letter-spacing: -1.2px; }
+    .role { font-size: 23px; fill: #c3ccdb; }
+    .kicker { font-size: 13px; font-weight: 600; fill: #8fa0bb; letter-spacing: 1.6px; }
+    .h { font-size: 17px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .arrow { stroke: #c3ccdb; stroke-width: 1.5; fill: none; }
+  </style>
+
+  <rect width="1200" height="330" rx="10" fill="#152033"/>
+  <rect x="56" y="44" width="34" height="5" fill="#cf3434"/>
+  <rect x="94" y="44" width="34" height="5" fill="#1f4fbf"/>
+
+  <text class="f name" x="56" y="110">Sung Won (David) Lee</text>
+  <text class="f role" x="56" y="148">Software developer in Seoul  ·  I like bringing ideas to life</text>
+
+  <text class="f kicker" x="56" y="204">HOW AN IDEA BECOMES A THING</text>
+
+  <g class="arrow">
+    <path d="M252 258 H279 M273 252 l6 6 l-6 6"/>
+    <path d="M475 258 H502 M496 252 l6 6 l-6 6"/>
+    <path d="M698 258 H725 M719 252 l6 6 l-6 6"/>
+    <path d="M921 258 H948 M942 252 l6 6 l-6 6"/>
+  </g>
+
+  <rect x="56" y="222" width="196" height="72" rx="4" fill="#ffffff"/>
+  <text class="f h" x="70" y="252" fill="#152033">Idea</text>
+  <text class="f s" x="70" y="275" fill="#56637a">Something I want to exist</text>
+
+  <rect x="279" y="222" width="196" height="72" rx="4" fill="#e3eafa"/>
+  <text class="f h" x="293" y="252" fill="#1f4fbf">Prototype</text>
+  <text class="f s" x="293" y="275" fill="#56637a">Smallest thing that runs</text>
+
+  <rect x="502" y="222" width="196" height="72" rx="4" fill="#e3eafa"/>
+  <text class="f h" x="516" y="252" fill="#1f4fbf">Test</text>
+  <text class="f s" x="516" y="275" fill="#56637a">Try to break it first</text>
+
+  <rect x="725" y="222" width="196" height="72" rx="4" fill="#ffffff"/>
+  <text class="f h" x="739" y="252" fill="#152033">Ship</text>
+  <text class="f s" x="739" y="275" fill="#56637a">Deployed, not just done</text>
+
+  <rect x="948" y="222" width="196" height="72" rx="4" fill="#cf3434"/>
+  <text class="f h" x="962" y="252" fill="#ffffff">Live</text>
+  <text class="f s" x="962" y="275" fill="#ffffff">Used for real</text>
+</svg>
